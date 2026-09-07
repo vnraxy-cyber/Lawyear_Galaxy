@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Consultation — Galaxy Lawyer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">GAL<span class="accent-letters">AXY</span></span>
+      <span class="brand-sub">LAWYER</span>
+      <span class="brand-rule"></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="lawyers.html">Lawyers</a>
+      <a href="articles.html">Articles</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="booking.html" class="btn btn-gold btn-sm">Consult Now</a>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap"><div class="breadcrumb"><a href="index.html">Home</a> / <a href="#">Booking Consultation</a></div></div>
+
+  <section class="section-tight booking-app">
+    <div class="wrap">
+      <h1 style="font-size:1.9rem;">Book a Consultation</h1>
+
+      <div class="stepper">
+        <div class="step current"><div class="step-circle">1</div><span class="label">Select Service</span></div>
+        <div class="step"><div class="step-circle">2</div><span class="label">Choose Lawyer</span></div>
+        <div class="step"><div class="step-circle">3</div><span class="label">Date &amp; Time</span></div>
+        <div class="step"><div class="step-circle">4</div><span class="label">Your Information</span></div>
+        <div class="step"><div class="step-circle">5</div><span class="label">Confirmation</span></div>
+      </div>
+
+      <!-- Step 1: Service -->
+      <div class="booking-step active" data-step="1">
+        <div class="card" style="max-width:640px;">
+          <h3 style="margin-bottom:16px;">Select a service</h3>
+          <label class="option-row selected" data-service="Business Law">
+            <input type="radio" name="service" checked>
+            <span><strong>Business Law</strong><span>Legal support for companies</span></span>
+          </label>
+          <label class="option-row" data-service="Family Law">
+            <input type="radio" name="service">
+            <span><strong>Family Law</strong><span>Family and marriage issues</span></span>
+          </label>
+          <label class="option-row" data-service="Criminal Law">
+            <input type="radio" name="service">
+            <span><strong>Criminal Law</strong><span>Defense for criminal cases</span></span>
+          </label>
+          <label class="option-row" data-service="Property Law">
+            <input type="radio" name="service">
+            <span><strong>Property Law</strong><span>Property and real estate</span></span>
+          </label>
+          <label class="option-row" data-service="Contract Law">
+            <input type="radio" name="service">
+            <span><strong>Contract Law</strong><span>Contracts and agreements</span></span>
+          </label>
+        </div>
+        <div class="booking-actions"><span></span><button class="btn btn-gold" data-next>Next Step</button></div>
+      </div>
+
+      <!-- Step 2: Lawyer -->
+      <div class="booking-step" data-step="2">
+        <div class="grid grid-3">
+          <label class="option-row selected" data-lawyer="Michael Anderson">
+            <input type="radio" name="lawyer" checked>
+            <span><strong>Michael Anderson</strong><span>Senior Partner · Business Law</span></span>
+          </label>
+          <label class="option-row" data-lawyer="David Williams">
+            <input type="radio" name="lawyer">
+            <span><strong>David Williams</strong><span>Senior Associate · Business Law</span></span>
+          </label>
+          <label class="option-row" data-lawyer="James Wilson">
+            <input type="radio" name="lawyer">
+            <span><strong>James Wilson</strong><span>Associate · Business Law</span></span>
+          </label>
+        </div>
+        <div class="booking-actions"><button class="btn btn-outline" data-prev>Back</button><button class="btn btn-gold" data-next>Next Step</button></div>
+      </div>
+
+      <!-- Step 3: Date & Time -->
+      <div class="booking-step" data-step="3">
+        <div class="booking-grid">
+          <div class="booking-col card">
+            <h3>Select Date</h3>
+            <div class="cal-head">
+              <button class="cal-prev" type="button" aria-label="Previous month">‹</button>
+              <span class="cal-label"></span>
+              <button class="cal-next" type="button" aria-label="Next month">›</button>
+            </div>
+            <div class="cal-grid" style="margin-bottom:6px;">
+              <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+            </div>
+            <div class="cal-grid cal-grid-days"></div>
+          </div>
+          <div class="booking-col card">
+            <h3>Select Time</h3>
+            <div class="time-slot selected">09:00 - 10:00</div>
+            <div class="time-slot">10:00 - 11:00</div>
+            <div class="time-slot">11:00 - 12:00</div>
+            <div class="time-slot">14:00 - 15:00</div>
+            <div class="time-slot">15:00 - 16:00</div>
+          </div>
+        </div>
+        <div class="booking-actions"><button class="btn btn-outline" data-prev>Back</button><button class="btn btn-gold" data-next>Next Step</button></div>
+      </div>
+
+      <!-- Step 4: Info -->
+      <div class="booking-step" data-step="4">
+        <div class="card" style="max-width:640px;">
+          <h3 style="margin-bottom:16px;">Your Information</h3>
+          <form id="booking-info-form">
+            <div class="form-row">
+              <div class="field"><label for="bname">Full Name</label><input id="bname" name="name" type="text" placeholder="Your name" required></div>
+              <div class="field"><label for="bphone">Phone Number</label><input id="bphone" name="phone" type="tel" placeholder="+62 8xx-xxxx-xxxx" required></div>
+            </div>
+            <div class="field"><label for="bemail">Email Address</label><input id="bemail" name="email" type="email" placeholder="you@email.com" required></div>
+            <div class="field"><label for="bnotes">Case Notes (optional)</label><textarea id="bnotes" name="notes" placeholder="Briefly describe your situation..."></textarea></div>
+          </form>
+        </div>
+        <div class="booking-actions"><button class="btn btn-outline" data-prev>Back</button><button class="btn btn-gold" data-next>Review &amp; Confirm</button></div>
+      </div>
+
+      <!-- Step 5: Confirmation -->
+      <div class="booking-step" data-step="5">
+        <div class="card confirm-box">
+          <div class="confirm-tick">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 12 5 5 9-10"/></svg>
+          </div>
+          <h2 style="font-size:1.6rem;">Your consultation is booked!</h2>
+          <p>We've reserved your slot. A confirmation email with meeting details will be sent shortly.</p>
+          <div class="card summary-card">
+            <ul>
+              <li><span>Service</span><span id="sum-service">—</span></li>
+              <li><span>Lawyer</span><span id="sum-lawyer">—</span></li>
+              <li><span>Date</span><span id="sum-date">—</span></li>
+              <li><span>Time</span><span id="sum-time">—</span></li>
+              <li><span>Name</span><span id="sum-name">—</span></li>
+            </ul>
+          </div>
+          <div style="margin-top:26px;"><a href="index.html" class="btn btn-navy">Back to Home</a></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="brand-mark">GALAXY LAWYER</span>
+      <p>Providing reliable, professional, and result-driven legal services for your business, family, and personal needs.</p>
+      <div class="footer-social"><a href="#">f</a><a href="#">in</a><a href="#">▶</a><a href="#">◎</a></div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="lawyers.html">Lawyers</a></li><li><a href="articles.html">Articles</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Practice Areas</h4>
+      <ul><li><a href="business-law.html">Business Law</a></li><li><a href="services.html">Family Law</a></li><li><a href="services.html">Criminal Law</a></li><li><a href="services.html">Property Law</a></li><li><a href="services.html">Contract Law</a></li><li><a href="services.html">Civil Litigation</a></li></ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><span>📍</span><span>Galaxy Tower, 20th Floor, Jl. Sudirman Kav. 123, Jakarta, Indonesia</span></li>
+        <li><span>📞</span><span>+62 812-3456-7890</span></li>
+        <li><span>✉️</span><span>info@galaxylawyer.com</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap"><span>© 2025 Galaxy Lawyer. All rights reserved.</span><span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></span></div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
